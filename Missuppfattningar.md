@@ -1,0 +1,1 @@
+Vanliga missuppfattningar inom olika områden för programmering.
