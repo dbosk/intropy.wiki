@@ -4,6 +4,10 @@ Fokus är följande:
 (c) Lektionsstudier (lesson studies) och
 (d) annan forskningslitteratur som inte utgått från variationsteorin, analysera resultaten med variationsteori. Litteratur om "misconceptions" är exempelvis väldigt intressant.
 
+# Nyckelord för sökningar
+
+- [Google Scholar: "variation theory" programming CS1](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%22variation+theory%22+programming+CS1&btnG=)
+
 # Studier med variationsteori
 
 ## Learning studies (a)
