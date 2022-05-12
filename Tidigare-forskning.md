@@ -6,12 +6,12 @@ Fokus är följande:
 
 # Studier med variationsteori
 
-## (a) Learning studies
+## Learning studies (a)
 
-## (b) Andra studier med variationsteori
+## Andra studier med variationsteori (b)
 
 
 
-# (c) Lesson studies
+# Lesson studies (c)
 
-# (d) Övriga studier
+# Övriga studier (d)
