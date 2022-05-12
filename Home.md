@@ -1,1 +1,1 @@
-Welcome to the intropy wiki!
+Dokumentation för Introduktion till programmering.
