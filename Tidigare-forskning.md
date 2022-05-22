@@ -6,7 +6,7 @@ Fokus är följande:
 
 # Nyckelord för sökningar
 
-- [Google Scholar: "variation theory" programming CS1](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%22variation+theory%22+programming+CS1&btnG=)
+- [Google Scholar: "variation theory" programming CS1](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%22variation+theory%22+programming+CS1&btnG=), inkluderade den första artikeln i resultaten.
 
 # Studier med variationsteori
 
