@@ -5,13 +5,15 @@ Vanliga missuppfattningar inom olika områden för programmering.
 - [Google Scholar: "common misconceptions in intro to programming"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+in+intro+to+programming&btnG=)
 
 ## Kriterier för valda artiklar
-> Titeln ska handla om misconceptions och ska helst inte rikta in sig på ett specifikt språk (men kan rikta in sig på objekt-orienteradespråk som grupp). Gått ifrån det om abstraktet ser riktigt bra ut.
+> Titeln ska handla om misconceptions och ska helst rikta in sig på python, eller språk som liknar python (men kan också rikta in sig på objekt-orienteradespråk som grupp). Gått ifrån det om abstraktet ser riktigt bra ut.
 
 > Nu i början har jag valt att fokusera på det som är gjort på denna sida av 2000-talet. Tänker att de som lär sig programmera idag har en annan initial förståelse för datorer, än de som lärde sig programmera på 80-talet. 
 
 > Vissa artiklar har jag valt bort pga att de fokuserar på varför man ska/inte ska använda ett visst språk inom C1. Kan vara intressant att läsa artiklarna om python senare, men upplever de för subjektiva för skedet vi är i nu.
 
 > Vissa artiklar som verkar intressanta har jag inte heller åtkomst till. FYI.
+
+> Har avslutat en sökning när det gått 10 artiklar som säger samma sak, eller 10 artiklar som inte handlar om det jag söker efter
 
 # Litterära studier
 
