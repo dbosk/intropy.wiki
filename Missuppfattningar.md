@@ -1,6 +1,7 @@
 Vanliga missuppfattningar inom olika områden för programmering.
 
 # Nyckelord för sökningar
+> Vissa artiklar har jag valt bort pga att de fokuserar på varför man ska/inte ska använda ett visst språk inom C1. Kan vara intressant att läsa artiklarna om python senare, men upplever de för subjektiva för det här skedet
 
 - [Google Scholar: "common misconceptions in intro to programming"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+in+intro+to+programming&btnG=)
 
