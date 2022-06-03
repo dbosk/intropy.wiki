@@ -17,7 +17,7 @@ Finally, strategies and tools to address difficulties including misconceptions a
 by students are related to many factors including unfamiliarity of syntax, natural language, math knowledge,
 inaccurate mental models, lack of strategies, programming environments, and teachers’ knowledge and instruction. However, many sources of students’ difficulties have connections with students’ prior knowledge.
 
-###Celinas tankar:
+### Celinas tankar:
 Den här artikeln tar upp flera intressanta delar av problem (missförstånd) som dyker upp när studenter lär sig programmera. Det jag tycker är värt att tänka vidare på härifrån är:
 >> Syntaktiska missförstånd. 
 Syntaktiskta missförstånd är vanligt. Exempelvis skillnaden på a=b och a==b. Som tur var är ju python snällare när det kommer till syntaxen än java, men det finns ändå några vanliga fallgropar.
