@@ -18,7 +18,7 @@ by students are related to many factors including unfamiliarity of syntax, natur
 inaccurate mental models, lack of strategies, programming environments, and teachers’ knowledge and instruction. However, many sources of students’ difficulties have connections with students’ prior knowledge.
 
 ### Celinas tankar:
-Den här artikeln tar upp flera intressanta delar av problem (missförstånd) som dyker upp när studenter lär sig programmera. Det jag tycker är värt att tänka vidare på härifrån är:
+#### Tre typer av missförstånd:
 > Syntaktiska missförstånd:
 Syntaktiskta missförstånd är vanligt. Exempelvis skillnaden på a=b och a==b. Som tur var är ju python snällare när det kommer till syntaxen än java, men det finns ändå några vanliga fallgropar.
 
@@ -28,7 +28,9 @@ Exempel som lyfts i artikeln är hur variabler fungerar (du skriver över dem, d
 > Strategiska missförstånd:
 Hur en ska planera, skriva och felsöka i ett program är något som är svårt för nybörjare. Att få ett problem och dela upp det i mindre problem är också svårt.
 
-> Lösningar som artikeln lyfter:
+#### Förklaringar till missförstånden:
+
+#### Lösningar: 
 * Färdiga exempelprogram. Ju bättre, tydligare och fler exempelprogram vi visar, desto mer kan vi påverka hur studenterna kodar. Artikeln säger "Well-chosen program examples are important, because novice programmers often construct their knowledge from them (Fleury 1991). Example programs should be clear and designed to help students build accurate understanding of programming and improve knowledge transfer.". 
 * Låta eleverna beskriva, förstå och felsöka i färdiga program. Från artikeln " Furthermore, novices usually gain more benefits from worked-out examples than non-novices (Tuovinen and Sweller 1999). Requiring students to read, trace, and explain example programs is also a useful strategy (Mayer 1981; Teague and Lister 2014). Program comprehension is important for writing and debugging code (Lister et al. 2009; Lopez et al. 2008; McCauley et al. 2008). However, novice programmers usually lack program comprehension skills and simply interpret code line by line without seeing the “forest” (Lister et al. 
 2006; McCauley et al. 2008). Developing learning experiences such as reading and comprehending example programs may help to uncover students’ misconceptions and other difficulties, and develop their skills of writing and debugging code (McCauley et al. 2008; Teague and Lister 2014; Vainio and Sajaniemi 2007).
