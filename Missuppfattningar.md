@@ -72,7 +72,7 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 > This paper has identified and characterized several misconceptions observed in students learning about object concepts, and has described simple teaching measures to avoid them. Pedagogical issues have been discussed of particular importance when constructing teaching or assessment examples.
 
 
-> Kommentar om artikeln: Den här undersökningen är gjord på en hyfsat liten grupp av studenter, men det de fått fram tycker jag ändå går att använda vidare och kika mer på. Lyft de delar jag tyckte var mest intressant. Den är ganska "hands-on" artikeln, finns nog mer att hitta på ämnet som gör att vi får en bättre bild av ämnet.
+> Kommentar om artikeln: Den här undersökningen är gjord på en hyfsat liten grupp av studenter, men det de fått fram tycker jag ändå går att använda vidare och kika mer på. Lyft de delar jag tyckte var mest intressant. Den är ganska "hands-on" artikeln, finns nog mer att hitta på ämnet som gör att vi får en bättre bild. Det som fick mig att fastna lite extra är också att jag upplevde att vi i höstas gjorde många av de fel som nämns i artikeln (just angående klasser), vilket gjorde att studenterna hade det svårt när de kom till p-uppgiften.
 
 ### Viktiga delar från artikeln:
 * De första klassexemplena som studenterna ser kommer att påverka deras bild av klasser och kan riskera att skapa stora missförstånd. Viktigt att de första klasserna de ser inte är för snarlika och framförallt att de inte är för simplifierade. 
