@@ -19,16 +19,26 @@ inaccurate mental models, lack of strategies, programming environments, and teac
 
 ### Celinas tankar:
 #### Tre typer av missförstånd:
-> Syntaktiska missförstånd:
+* Syntaktiska missförstånd:
 Syntaktiskta missförstånd är vanligt. Exempelvis skillnaden på a=b och a==b. Som tur var är ju python snällare när det kommer till syntaxen än java, men det finns ändå några vanliga fallgropar.
 
-> Konceptionella missförstånd:
+*  Konceptionella missförstånd:
 Exempel som lyfts i artikeln är hur variabler fungerar (du skriver över dem, de kan bara hålla en sak m.m). Också att variabelnamnen egentligen inte gör något (om du döper en variabel till largest, så kommer inte programmet automatiskt att bara spara det största värdet där). Även hur if/else statements fungerar, loopar m.m. Hur klasser och objekt fungerar är också något som lyfts som ett vanligt problem (något vi alla nog kan känna igen oss i).
 
-> Strategiska missförstånd:
+*  Strategiska missförstånd:
 Hur en ska planera, skriva och felsöka i ett program är något som är svårt för nybörjare. Att få ett problem och dela upp det i mindre problem är också svårt.
 
 #### Förklaringar till missförstånden:
+
+* Task Complexity and Cognitive Load:
+"Task complexity may contribute to students’ difficulties in programming by increasing students’ cognitive load and leading to confusion (Anderson and Jeffries 1985; Muller et al. 2007; Spohrer and Soloway 1986). As novices who are learning to program are not familiar with all the new terms and syntax of the programming language, they may forget some basic syntactical parts of statements such as parentheses, braces, and semicolons (Altadmri and Brown 2015; Garner et al. 2005; Jackson et al. 2005), or they may confuse basic operators (Sirkia and Sorva 2012; Sleeman et al. 1986) when they write programs. In a study of CS1 students, Sanders and Thomas (2007) found that most of the students submitted flawless programs for the first assignment but when tasks became more challenging, students started to make more syntactic mistakes. By analyzing student errors in programming, Anderson and Jeffries (1985) found that the complexity of the task made students unable to retain information in their working memory and led them to omit necessary parts of the code."
+* Natural language
+* Math knowledge
+* Flawed mental knowledge: Studenter har en bild av hur datorn kommer förstå programmet. "For example, beginners often assume the computer is intelligent like a human being. Pea (1986) found evidence of what he termed a superbug, in which beginning students attributed an intelligence to the computer such that it could interpret what they wished for the computer to do and carry it out. Sleeman et al. (1986) also indicated that a deep error results from students’ belief that computers can think like humans"
+* Inadequate Patterns and Strategies
+* Environmental Factors
+* Teachers’ Instruction and Knowledge: Vad vi säger när vi lär ut kan bidra till missförstånden. "Sometimes teaching itself may contribute to students’ inaccurate mental models; examples of problematic teaching strategies include using inappropriate analogies, models, and metaphors (Taber 2014).". Här tänker jag mycket på vad vi kan råka slänga ur oss under övningar och labbar. Kul om vi kan snappa upp på såna här missförstånd!
+
 
 #### Lösningar: 
 * Färdiga exempelprogram. Ju bättre, tydligare och fler exempelprogram vi visar, desto mer kan vi påverka hur studenterna kodar. Artikeln säger "Well-chosen program examples are important, because novice programmers often construct their knowledge from them (Fleury 1991). Example programs should be clear and designed to help students build accurate understanding of programming and improve knowledge transfer.". 
@@ -36,9 +46,19 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 2006; McCauley et al. 2008). Developing learning experiences such as reading and comprehending example programs may help to uncover students’ misconceptions and other difficulties, and develop their skills of writing and debugging code (McCauley et al. 2008; Teague and Lister 2014; Vainio and Sajaniemi 2007).
 * Få studenterna att använda environments som hjälper dem. Om studenterna använder sig av t.ex Pycharm så kan de få hjälp med t.ex syntaxproblem och slipper sitta fast (något artikeln lyfter).
 * Hjälpprogram som hjälper studenterna att förstå hur koden exekveras. Det finns en del hemsidor som tydligt visar hur varje kodrad exekveras och det här kan hjälpa studenterna att utveckla sin "conceptional knowledge". En sida som jag använt och som även lyfts i artikeln är Online Python Tutor (https://pythontutor.com/render.html#mode=display).
+* Lära ut programmeringsstrategier. "After receiving explicit instruction in programming strategies, de Raadt (2008) indicated that students exhibited improved performance in programming and an increase in the ability to apply strategies while solving problems." 
+* Peer instruction. "PI is an instructional approach to engage students in building their own understanding of concepts using three steps: individually answering a question, discussing the question with peers, and responding to the question again (Simon et al. 2010)."
+* Conceptual Change Theories 
+
+#### Delar jag vill gå in djupare på
+* Hur olika textredigerare påverkar studenternas lärande (och minskar missförstånden)
+* Conceptual Change theories
+* Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem
+* Hur bra exempel ser ut för att täcka för hål och minska missförstånden
+* Vad som är bra programmeringsstrategier på en nybörjarnivå
 
 
-> Idéer på saker vi kan göra i kursen:
+#### Idéer på saker vi kan göra i kursen:
 * Jag tror det skulle vara intressant att i början av kursen göra något form av test som vi kan samla in data ifrån för att se vad för syntaktiska missförstånd studenterna har. Det här skulle kunna vara ett enkelt quiz (tänk Kahoot typ). Utifrån datan skulle vi kunna se över undervisningen för att se om det är något som brister och som då ökar på de här missförstånden. Det här kanske är något vi har ganska bra koll på redan (vi rättar ju ändå otroligt många labbar och sitter med på många labbtillfällen där vi ser var studenterna gör fel). 
 
 # Experimentella studier 
