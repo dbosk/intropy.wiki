@@ -4,6 +4,8 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 - [Google Scholar: "common misconceptions in intro to programming"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+in+intro+to+programming&btnG=)
 
+- [Google Scholar: "common misconceptions cs1"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+cs1&btnG=)
+
 ## Kriterier för valda artiklar
 > Titeln ska handla om misconceptions och ska helst rikta in sig på python, eller språk som liknar python (men kan också rikta in sig på objekt-orienteradespråk som grupp). Gått ifrån det om abstraktet ser riktigt bra ut.
 
