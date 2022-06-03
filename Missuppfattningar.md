@@ -64,3 +64,18 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 * En rolig (men kanske inte etiskt korrekt) skulle vara att i en av kurserna rekommendera ett environment, men inte göra det i andra kursen. Utifrån detta se om det blev någon skillnad i problem som dyker upp för studenterna. 
 
 # Experimentella studier 
+
+## Avoiding Object Misconceptions
+
+[Avoiding Object Misconceptions](https://dl.acm.org/doi/pdf/10.1145/268084.268132) av Simon Holland, Robert Griffiths, Mark Woodman (The Open University)
+
+> This paper has identified and characterized several misconceptions observed in students learning about object concepts, and has described simple teaching measures to avoid them. Pedagogical issues have been discussed of particular importance when constructing teaching or assessment examples.
+
+
+> Kommentar om artikeln: Den här undersökningen är gjord på en hyfsat liten grupp av studenter, men det de fått fram tycker jag ändå går att använda vidare och kika mer på. Lyft de delar jag tyckte var mest intressant. Den är ganska "hands-on" artikeln, finns nog mer att hitta på ämnet som gör att vi får en bättre bild av ämnet.
+
+### Viktiga delar från artikeln:
+* De första klassexemplena som studenterna ser kommer att påverka deras bild av klasser och kan riskera att skapa stora missförstånd. Viktigt att de första klasserna de ser inte är för snarlika och framförallt att de inte är för simplifierade. 
+* Artikeln lyfter en viktig aspekt angående vilka attribut de första klasserna studenterna ser har. Att det kanske inte är så bra om den har två attribut som båda är av samma typ, då det kan ses som en finare inpackning av en variabel. 
+* Inte ge bilden av att klasser bara är databaser
+* Hur instanser av en klass sparas ner. Viktigt att visa olika sätt att spara objektreferenser på. Att en referens till ett objekt kan sparas i flera olika variabler, att en referens kan skrivas över, att ett objekts attribut inte är kopplade till variabelnamnet osv. 
