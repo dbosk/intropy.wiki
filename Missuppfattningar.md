@@ -97,7 +97,7 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > Kommentar om artikeln: Kul grej! Tyvärr fokuserar den bara på syntax, vilket är något som jag iallafall inte tror är/kommer vara vårt största problem. Men kul läsning fick jag!
 
-##Thinking out of the box: comparing metaphors for variables in programming education
+## Thinking out of the box: comparing metaphors for variables in programming education
 
 [Thinking out of the box: comparing metaphors for variables in programming education](https://dl.acm.org/doi/abs/10.1145/3265757.3265765) av Felienne Hermans, Alaaeddin Swidan, Efthimia Aivaloglou, Marileen Smit
 
