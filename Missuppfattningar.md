@@ -6,6 +6,8 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 - [Google Scholar: "common misconceptions cs1"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+cs1&btnG=)
 
+- [Google Scholar: "programming misconceptions student mistakes"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=programming+misconceptions+student+mistakes&oq=common+misconceptions+cs1)
+
 ## Kriterier för valda artiklar
 > Titeln ska handla om misconceptions och ska helst rikta in sig på python, eller språk som liknar python (men kan också rikta in sig på objekt-orienteradespråk som grupp). Gått ifrån det om abstraktet ser riktigt bra ut.
 
@@ -16,6 +18,21 @@ Vanliga missuppfattningar inom olika områden för programmering.
 > Vissa artiklar som verkar intressanta har jag inte åtkomst till. Lagt länkar till dessa, tillsammans med abstrakt, längst ner. FYI.
 
 > Har avslutat en sökning när det gått 10 artiklar som säger samma sak, eller 10 artiklar som inte handlar om det jag söker efter
+
+#Celinas kladdpapper
+
+## Delar jag vill gå in djupare på
+* Hur olika textredigerare påverkar studenternas lärande (och minskar missförstånden)
+* Conceptual Change theories
+* Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem
+* Hur bra exempel ser ut för att täcka för hål och minska missförstånden
+* Vad som är bra programmeringsstrategier på en nybörjarnivå
+
+
+## Idéer på saker vi kan undersöka i kurserna:
+* Jag tror det skulle vara intressant att i början av kursen göra något form av test som vi kan samla in data ifrån för att se vad för syntaktiska missförstånd studenterna har. Det här skulle kunna vara ett enkelt quiz (tänk Kahoot typ). Utifrån datan skulle vi kunna se över undervisningen för att se om det är något som brister och som då ökar på de här missförstånden. Det här kanske är något vi har ganska bra koll på redan (vi rättar ju ändå otroligt många labbar och sitter med på många labbtillfällen där vi ser var studenterna gör fel). 
+* En rolig (men kanske inte etiskt korrekt) skulle vara att i en av kurserna rekommendera ett environment, men inte göra det i andra kursen. Utifrån detta se om det blev någon skillnad i problem som dyker upp för studenterna. 
+
 
 # Litterära studier
 
@@ -63,18 +80,6 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 * Peer instruction. "PI is an instructional approach to engage students in building their own understanding of concepts using three steps: individually answering a question, discussing the question with peers, and responding to the question again (Simon et al. 2010)."
 * Conceptual Change Theories 
 
-#### Delar jag vill gå in djupare på
-* Hur olika textredigerare påverkar studenternas lärande (och minskar missförstånden)
-* Conceptual Change theories
-* Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem
-* Hur bra exempel ser ut för att täcka för hål och minska missförstånden
-* Vad som är bra programmeringsstrategier på en nybörjarnivå
-
-
-#### Idéer på saker vi kan undersöka i kurserna:
-* Jag tror det skulle vara intressant att i början av kursen göra något form av test som vi kan samla in data ifrån för att se vad för syntaktiska missförstånd studenterna har. Det här skulle kunna vara ett enkelt quiz (tänk Kahoot typ). Utifrån datan skulle vi kunna se över undervisningen för att se om det är något som brister och som då ökar på de här missförstånden. Det här kanske är något vi har ganska bra koll på redan (vi rättar ju ändå otroligt många labbar och sitter med på många labbtillfällen där vi ser var studenterna gör fel). 
-* En rolig (men kanske inte etiskt korrekt) skulle vara att i en av kurserna rekommendera ett environment, men inte göra det i andra kursen. Utifrån detta se om det blev någon skillnad i problem som dyker upp för studenterna. 
-
 # Experimentella studier 
 
 ## Avoiding Object Misconceptions
@@ -107,6 +112,12 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > Kommentar om artikeln: Den här var svårläst. De missförstånden som tas upp nämns redan i "Students’ Misconceptions and Other Difficulties in Introductory Programming: A Literature Review" och "Learnersourcing at Scale to Overcome Expert Blind Spots for Introductory Programming". Det nya den här artikeln bidrar med är reflektionerna som kommer med förklaringen av videon. De här reflektionerna är dock inte inom vårt "scope". 
 
+## Identifying Novice Student Programming Misconceptions and Errors From Summative Assessments
+[Identifying Novice Student Programming Misconceptions and Errors From Summative Assessments](https://journals.sagepub.com/doi/pdf/10.1177/0047239515627263) av Ashok Kumar Veerasamy, Daryl D’Souza and Mikko-Jussi Laakso (Journal of Educational Technology)
+
+> This article presents a study aimed at examining the novice student answers in an introductory programming final e-exam to identify misconceptions and types of errors. Our study used the Delphi concept inventory to identify student misconceptions and skill, rule, and knowledge-based errors approach to identify the types of errors made by novices in Python programming. The students’ responses to each question were scrutinized by using the Delphi concept inventory, heuristic-analytic theory, and neo-Piagetian theory of cognitive development for qualitative data analysis. Moreover, the motivation for this exploratory study was to also address the misconceptions that students held in programming and help educators to redefine the teaching methods to correct those alternative conceptions. Student misconceptions were spotted in list referencing and inbuilt functions in Python. In a further quantitative analysis, the study found that students who had misconceptions made knowledge errors and failed to complete the coding tasks. Surprisingly, and coincidentally, it was identified that only a few students were able to write code related to mathematical problems.
+
+> Kommentar om artikeln: 
 # Artiklar jag ej har tillgång till som kan vara intressanta
 
 ## Thinking out of the box: comparing metaphors for variables in programming education
