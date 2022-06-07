@@ -121,6 +121,35 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > Kommentar om artikeln: Jag tyckte om hur den delade upp misstag under examinationen i tre delar; skill-based errors, rule-based errors och knowledge-based errors. De kategoriserade elevernas misstag utifrån vad eleven hade gjort för misstag, var misstaget skett och om liknande misstag gjorts av eleven. Det här är intressant för att kunna mappa hela elevgruppens kunskap och se var kursen brister. I studien såg de en hel del knowledge-based errors, t.ex return-värdet från funktioner blev fel för många och indexeringen av listor blev svårt. Vad jag hittar så hittade de inga nya misstag/missförstånd som inte tidigare studier hittat. Deras studie gjordes också bara på 39 elever i samma kursomgång, så den är ju inte särskilt täckande. De drar inte heller några kopplingar mellan misstagen eleverna gjort och vanliga missförstånd som kan ske, utan nämner det i "framtida forskning" avsnittet: " Further research could be conducted to measure the correlation between type of errors committed by student and student misconceptions". De nämner i abstractet också att den ska vara till en hjälp för lärare att ändra sina metoder för att hjälpa eleverna, men tycker ärligt talat inte studien är till så stor hjälp. MEN! Något intressant de hitta var att eleverna hade svårare att lösa uppgifter som involverade matematik, det här är något som kan vara intressant att kika på för våra kurser, då många av labbarna kretsar kring just matte. I "framtida forskning" säger de att det skulle vara intressant att se om det kan ha att göra med "matte-ångest", vilket jag också tycker låter spännande!
 
+## Variable Evaluation: an Exploration of Novice Programmers’ Understanding and Common Misconceptions
+[Variable Evaluation: an Exploration of Novice Programmers’ Understanding and Common Misconceptions](https://dl.acm.org/doi/pdf/10.1145/3017680.3017724)
+
+> For novice programmers one of the most problematic concepts is variable assignment and evaluation. Several questions emerge in the mind of the beginner, such as what does x = 7 + 4 or x = x + 1 really mean? For instance, many students initially think that such statements store the entire calculation in variable x, evaluating the result lazily when actually needed. The common increment pattern x = x + 1 is even believed to be outright impossible. This paper discusses a multi-year project examining how high school students think of assignments and variables. In particular, where does the misconception of storing entire calculations come from? Can we explain the students' thinking and help them develop correct models of how programming works?
+
+It is particularly striking that a model of the computer as a machine with algebraic capabilities would indeed produce the observed misconceptions. The misconception might simply be attributed to the expectation that the computer performs computations the exact same way students are taught to in mathematics.
+
+> Kommentar om artikeln: Det här var en intressant artikeln, då den fördjupar sig i hur en elevs mattekunskaper kan skapa problem när de ska lära sig programmera. Studien är gjord på gymnasieelever, men jag tänker att det ändå är applicerbart på våra studenter, då de oftast ändå kommer direkt från gymnasiet och oftast inte har programmerat tidigare. Artikeln fokuserar på variabler och hur variabler i programmering skiljer sig från variabler i python. Den fokuserar på tre olika delar i variabler (kopierat direkt från artikeln):
+
+1. Syntax. Some students believe that assignments are symmetric, i. e. x = 2 and 2 = x are both valid. Others believe that a variable’s name determines its contents, e. g., that a variable called “max” will automatically hold the maximum value of a list.
+2. The Nature of Variables. Variables are sometimes seen as boxes that can hold more than one value or have a memory. Some students also think that after a variable has been accessed, it is “empty” afterwards. An interesting misconception is that variables hold unevaluated expressions such as 2 + 3 or x The actual value would then be computed when the variable’s value is accessed. This notion is discussed in detail in this paper. 
+3. Assignments. Due to the syntactical similarity with equations, some students believe that assignments are actual equations to be solved by the computer. Others believe that an assignment such as x = y links the two variables together, so that x and y will always hold the same value. This last misconception of x = y linking x and y together becomes much more relevant when references are introduced. For instance, in Python x and y might indeed be linked together if y is a list. Interestingly, some students believe that the entire “equation” is stored. This misconception is very similar to the notion that a variable holds the entire unevaluated expression. The difference between this misconception and the idea that a variable holds an unevaluated expression might lie in that some students do not think in terms of variables at all but assume that the computer stores equations independently of variables.
+
+De här tre delarna tycker jag verkar viktiga även för våra kurser och kan vara bra delar att visualisera för studenterna redan från början av kursen (vet att jag själv sett dessa problem och att jag tagit upp delar av det som exempel för studenterna på övningar/labbtillfällen.
+
+Ett annat intressant stycke från artikeln som jag tycker är värt att nämna är: "Of particular importance are the answers to problem [P4]. They show that, indeed, some students’ mental models of the evaluation and assignment of variables are wrong. Roughly a third of the students seems to have assumed that an assignment is evaluated lazily at the time when the variable’s value is actually used."
+
+Det här är resultatdiskussion utifrån elevernas svar på denna uppgift:
+
+x = 5
+def f(x):
+ return x∗x
+g = x∗x
+x = 8
+print f(2)
+print f(x)
+print g
+
+Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge för resultat.
 
 # Artiklar jag ej har tillgång till som kan vara intressanta
 
