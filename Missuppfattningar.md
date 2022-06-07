@@ -161,6 +161,47 @@ print g
 
 Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge för resultat.
 
+## Teaching Python programming to novices: Addressing misconceptions and creating a development environment
+
+[Teaching Python programming to novices: Addressing misconceptions and creating a development environment](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/129666/eth-50720-02.pdf)
+
+> Del av abstrakt: One of the great challenges in teaching to program is to help students understand how programming actually works. Students unavoidably develop misconceptions during their learning process, which must be corrected through skillful feedback. Such misconceptions reach from rather simple syntactical problems to deep underlying misunderstandings about what a computational machine is, and how it works. With the objective to assist the students in developing correct mental models, we must understand these misconceptions, and how to correct them.
+
+> Kommentar: Det här är ju då en bok och inte en artikel. Imorgon tänkte jag gräva ner mig i dessa 120 sidor, abstraktet ser iallafall lovande ut!
+
+
+## Tracing quiz set to identify novices' programming misconceptions
+
+[Tracing quiz set to identify novices' programming misconceptions](https://dl.acm.org/doi/abs/10.1145/2526968.2526978) av Takayuki Sekiya, Kazunori Yamaguchi
+
+> Novice programmers' understanding of conditional and loop constructs are often incomplete. They seem to understand a single conditional or single loop, but fail to understand the combination of them. We propose a method for finding misconceptions underlying this failure. We first developed a tracing quiz set to locate the exact points at which students will fail. Second, we identified some misconceptions from experiments on five courses. Third, to use and validate these misconceptions, we developed an interactive test system which showed the correct answers to the students and requested them to describe their explanations. The experiments showed that some misconceptions affected the overall performance of the students.
+
+> Kommentar om artikeln: 
+
+## 37 Million Compilations: Investigating Novice Programming Mistakes in Large-Scale Student Data
+
+[37 million compilations: Investigating novice programming mistakes in large-scale student data](https://dl.acm.org/doi/abs/10.1145/2676723.2677258) av Amjad Altadmri, Neil C.C. Brown
+
+> Previous investigations of student errors have typically focused on samples of hundreds of students at individual institutions. This work uses a year's worth of compilation events from over 250,000 students all over the world, taken from the large Blackbox data set. We analyze the frequency, time-to-fix, and spread of errors among users, showing how these factors inter-relate, in addition to their development over the course of the year. These results can inform the design of courses, textbooks and also tools to target the most frequent (or hardest to fix) errors.
+
+> Kommentar om artikeln: 
+
+## Programming Misconceptions in an Introductory Level Programming Course Exam
+
+[Programming misconceptions in an introductory level programming course exam](https://dl.acm.org/doi/abs/10.1145/2899415.2899447) av Einari Kurvinen, Niko Hellgren, Erkki Kaila, Mikko-Jussi Laakso, Tapio Salakoski
+
+> Learning to program is known to be a difficult task, as the students typically lack the intrinsic motivation and find the new skills required difficult to master. It is hence typical for the educators to try to constantly improve their teaching methods to enhance the quality and outcome of the courses. We have developed an educational tool called ViLLE, which allows us to create interactive and automatically assessed programming exercises easily. In these exercises, the students have a near-to-authentic programming environment with compiler output and error messages provided. The same tool was used in our university's introductory programming course's final exam. In this paper, we analyze students' answers to three different coding exercises in this final exam. Since ViLLE automatically stores the program code when compiled, we have an access to previously unseen amounts of iterations of the exercise instead of just the final submission. The data is analyzed to identify typical misconceptions in programming exercises, and to show how the students gradually improve their answers based on the results and error messages. Finally, we discuss how the results of the analysis can be utilized to tackle these misconceptions during the course.
+
+> Kommentar om artikeln:
+
+## Identifying student misconceptions of programming
+
+[Identifying student misconceptions of programming](https://dl.acm.org/doi/abs/10.1145/1734263.1734299) av Lisa C. Kaczmarczyk, Elizabeth R. Petrick, J. Philip East, Geoffrey L. Herman
+
+> Computing educators are often baffled by the misconceptions that their CS1 students hold. We need to understand these misconceptions more clearly in order to help students form correct conceptions. This paper describes one stage in the development of a concept inventory for Computing Fundamentals: investigation of student misconceptions in a series of core CS1 topics previously identified as both important and difficult. Formal interviews with students revealed four distinct themes, each containing many interesting misconceptions. Three of those misconceptions are detailed in this paper: two misconceptions about memory models, and data assignment when primitives are declared. Individual misconceptions are related, but vary widely, thus providing excellent material to use in the development of the CI. In addition, CS1 instructors are provided immediate usable material for helping their students understand some difficult introductory concepts.
+
+> Kommentar om artikeln: 
+
 # Artiklar jag ej har tillgång till som kan vara intressanta
 
 ## Thinking out of the box: comparing metaphors for variables in programming education
