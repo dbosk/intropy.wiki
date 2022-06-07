@@ -19,7 +19,7 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 > Har avslutat en sökning när det gått 10 artiklar som säger samma sak, eller 10 artiklar som inte handlar om det jag söker efter
 
-#Celinas kladdpapper
+# Celinas kladdpapper
 
 ## Delar jag vill gå in djupare på
 * Hur olika textredigerare påverkar studenternas lärande (och minskar missförstånden)
