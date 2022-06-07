@@ -23,12 +23,12 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 ## Delar jag vill gå in djupare på
 * Hur olika textredigerare påverkar studenternas lärande (och minskar missförstånden)
-* Conceptual Change theories
-* Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem
-* Hur bra exempel ser ut för att täcka för hål och minska missförstånden
-* Vad som är bra programmeringsstrategier på en nybörjarnivå
-* Bruce’s list of Python programming misconceptions (Bruce, 2015)
-* Kan elevernas prestation påverkas om en labb kretsar kring matte?
+* Conceptual Change theories (nämndes i en artikel)
+* Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem (alltså hur ska instruktionerna se ut för att undvika att studenternas kognitiva hjärna inte blir overflowed)
+* Hur bra exempel ser ut för att täcka för hål och minska missförstånden (exempel för föreläsningar och övningar)
+* Vad som är bra programmeringsstrategier på en nybörjarnivå (hur man ska lägga upp sin programmering när man ska lösa ett större prolem)
+* Bruce’s list of Python programming misconceptions (Bruce, 2015) (användes i en av artiklarna)
+* Kan elevernas prestation påverkas om en labb kretsar kring matte? Och hur ska man hjälpa eleverna att skilja på matte och programmering?
 
 
 ## Idéer på saker vi kan undersöka i kurserna:
@@ -175,3 +175,11 @@ Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge fö
 [Preprogramming Knowledge: A Major Source of Misconceptions in Novice Programmers](https://www.tandfonline.com/doi/pdf/10.1207/s15327051hci0102_3?needAccess=true)
 
 > We present a process model to explain bugs produced by novices early in a programming course. The model was motivated by interviews with novice programmers solving simple programming problems. Our key idea is that many programming bugs can be explained by novices inappropriately using their knowledge of step-by-step procedural specifications in natural language. We view programming bugs as patches generated in response to an impasse reached by the novice while developing a program. We call such patching strategies bug generators. Several of our bug generators describe how natural language preprogramming knowledge is used by novices to create patches. Other kinds of bug generators are also discussed. We describe a representation both for novice natural language preprogramming knowledge and novice fragmentary programming knowledge. Using these representations and the bug generators, we evaluate the model by analyzing four interviews with novice programmers.
+
+# Artiklar som är intressanta men inte helt i scopet
+
+## Misconception-Driven Feedback: Results from an Experimental Study
+
+[Misconception-Driven Feedback: Results from an Experimental Study](https://dl.acm.org/doi/pdf/10.1145/3230977.3231002)
+
+> The feedback given to novice programmers can be substantially improved by delivering advice focused on learners' cognitive misconceptions contextualized to the instruction. Building on this idea, we present Misconception-Driven Feedback (MDF); MDF uses a cognitive student model and program analysis to detect mistakes and uncover underlying misconceptions. To evaluate the impact of MDF on student learning, we performed a quasi-experimental study of novice programmers that compares conventional run-time and output check feedback against MDF over three semesters. Inferential statistics indicates MDF supports significantly accelerated acquisition of conceptual knowledge and practical programming skills. Additionally, we present descriptive analysis from the study indicating the MDF student model allows for complex analysis of student mistakes and misconceptions that can suggest improvements to the feedback, the instruction, and to specific students.
