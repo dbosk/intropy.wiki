@@ -204,19 +204,21 @@ Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge fö
 
 # Artiklar jag ej har tillgång till som kan vara intressanta
 
-## Thinking out of the box: comparing metaphors for variables in programming education
 
-[Thinking out of the box: comparing metaphors for variables in programming education](https://dl.acm.org/doi/abs/10.1145/3265757.3265765) av Felienne Hermans, Alaaeddin Swidan, Efthimia Aivaloglou, Marileen Smit
-
-> When teaching novices programming, misconceptions can occur. Misconception are incorrect beliefs about certain programming concept. For example, some novices think that a variable can hold multiple values, in the case of two consecutive assignment statements, such as x = 5; x = 7. While explaining variables introductory materials often use the metaphor of a box for a variable, which might contribute to the 'multiple values' hypothesis. To investigate this, we design and run a controlled experiment with 496 novice programmers, both children and adults. Half of our participants receive an introductory programming lesson in which we explain a variable as a box, while the other half of participants receive the explanation of a variable as being a label. They are subsequently questioned about their understanding of variables. Our results show that, for the simple questions involving one assignment, the box group performs better. However, for questions involving the misconception --- with two consecutive assignment statements --- the label group outperforms the box group. This however primarily occurs when considering variables of type string, for integers subjects interpret the statements as numeric values to be added.
-
-> Kommentar: Jag har tyvärr inte tillgång till hela artikeln, men ska försöka få tillgång till den. Det som beskrivs i abstraktet är en utveckling av det som nämns snabbt i "Students’ Misconceptions and Other Difficulties in Introductory Programming: A Literature Review".
 
 ## Preprogramming Knowledge: A Major Source of Misconceptions in Novice Programmers
 
 [Preprogramming Knowledge: A Major Source of Misconceptions in Novice Programmers](https://www.tandfonline.com/doi/pdf/10.1207/s15327051hci0102_3?needAccess=true)
 
 > We present a process model to explain bugs produced by novices early in a programming course. The model was motivated by interviews with novice programmers solving simple programming problems. Our key idea is that many programming bugs can be explained by novices inappropriately using their knowledge of step-by-step procedural specifications in natural language. We view programming bugs as patches generated in response to an impasse reached by the novice while developing a program. We call such patching strategies bug generators. Several of our bug generators describe how natural language preprogramming knowledge is used by novices to create patches. Other kinds of bug generators are also discussed. We describe a representation both for novice natural language preprogramming knowledge and novice fragmentary programming knowledge. Using these representations and the bug generators, we evaluate the model by analyzing four interviews with novice programmers.
+
+## Thinking out of the box: comparing metaphors for variables in programming education
+
+[Thinking out of the box: comparing metaphors for variables in programming education](https://dl.acm.org/doi/abs/10.1145/3265757.3265765) av Felienne Hermans, Alaaeddin Swidan, Efthimia Aivaloglou, Marileen Smit
+
+> When teaching novices programming, misconceptions can occur. Misconception are incorrect beliefs about certain programming concept. For example, some novices think that a variable can hold multiple values, in the case of two consecutive assignment statements, such as x = 5; x = 7. While explaining variables introductory materials often use the metaphor of a box for a variable, which might contribute to the 'multiple values' hypothesis. To investigate this, we design and run a controlled experiment with 496 novice programmers, both children and adults. Half of our participants receive an introductory programming lesson in which we explain a variable as a box, while the other half of participants receive the explanation of a variable as being a label. They are subsequently questioned about their understanding of variables. Our results show that, for the simple questions involving one assignment, the box group performs better. However, for questions involving the misconception --- with two consecutive assignment statements --- the label group outperforms the box group. This however primarily occurs when considering variables of type string, for integers subjects interpret the statements as numeric values to be added.
+
+> Kommentar: Det som beskrivs i abstraktet är en utveckling av det som nämns snabbt i "Students’ Misconceptions and Other Difficulties in Introductory Programming: A Literature Review".
 
 # Artiklar som är intressanta men inte helt i scopet
 
