@@ -27,6 +27,7 @@ Vanliga missuppfattningar inom olika områden för programmering.
 * Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem
 * Hur bra exempel ser ut för att täcka för hål och minska missförstånden
 * Vad som är bra programmeringsstrategier på en nybörjarnivå
+* Bruce’s list of Python programming misconceptions (Bruce, 2015)
 
 
 ## Idéer på saker vi kan undersöka i kurserna:
