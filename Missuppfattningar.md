@@ -28,6 +28,7 @@ Vanliga missuppfattningar inom olika områden för programmering.
 * Hur bra exempel ser ut för att täcka för hål och minska missförstånden
 * Vad som är bra programmeringsstrategier på en nybörjarnivå
 * Bruce’s list of Python programming misconceptions (Bruce, 2015)
+* Kan elevernas prestation påverkas om en labb kretsar kring matte?
 
 
 ## Idéer på saker vi kan undersöka i kurserna:
@@ -118,7 +119,9 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > This article presents a study aimed at examining the novice student answers in an introductory programming final e-exam to identify misconceptions and types of errors. Our study used the Delphi concept inventory to identify student misconceptions and skill, rule, and knowledge-based errors approach to identify the types of errors made by novices in Python programming. The students’ responses to each question were scrutinized by using the Delphi concept inventory, heuristic-analytic theory, and neo-Piagetian theory of cognitive development for qualitative data analysis. Moreover, the motivation for this exploratory study was to also address the misconceptions that students held in programming and help educators to redefine the teaching methods to correct those alternative conceptions. Student misconceptions were spotted in list referencing and inbuilt functions in Python. In a further quantitative analysis, the study found that students who had misconceptions made knowledge errors and failed to complete the coding tasks. Surprisingly, and coincidentally, it was identified that only a few students were able to write code related to mathematical problems.
 
-> Kommentar om artikeln: 
+> Kommentar om artikeln: Jag tyckte om hur den delade upp misstag under examinationen i tre delar; skill-based errors, rule-based errors och knowledge-based errors. De kategoriserade elevernas misstag utifrån vad eleven hade gjort för misstag, var misstaget skett och om liknande misstag gjorts av eleven. Det här är intressant för att kunna mappa hela elevgruppens kunskap och se var kursen brister. I studien såg de en hel del knowledge-based errors, t.ex return-värdet från funktioner blev fel för många och indexeringen av listor blev svårt. Vad jag hittar så hittade de inga nya misstag/missförstånd som inte tidigare studier hittat. Deras studie gjordes också bara på 39 elever i samma kursomgång, så den är ju inte särskilt täckande. De drar inte heller några kopplingar mellan misstagen eleverna gjort och vanliga missförstånd som kan ske, utan nämner det i "framtida forskning" avsnittet: " Further research could be conducted to measure the correlation between type of errors committed by student and student misconceptions". De nämner i abstractet också att den ska vara till en hjälp för lärare att ändra sina metoder för att hjälpa eleverna, men tycker ärligt talat inte studien är till så stor hjälp. MEN! Något intressant de hitta var att eleverna hade svårare att lösa uppgifter som involverade matematik, det här är något som kan vara intressant att kika på för våra kurser, då många av labbarna kretsar kring just matte. I "framtida forskning" säger de att det skulle vara intressant att se om det kan ha att göra med "matte-ångest", vilket jag också tycker låter spännande!
+
+
 # Artiklar jag ej har tillgång till som kan vara intressanta
 
 ## Thinking out of the box: comparing metaphors for variables in programming education
