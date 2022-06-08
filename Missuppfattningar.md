@@ -131,39 +131,39 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > For novice programmers one of the most problematic concepts is variable assignment and evaluation. Several questions emerge in the mind of the beginner, such as what does x = 7 + 4 or x = x + 1 really mean? For instance, many students initially think that such statements store the entire calculation in variable x, evaluating the result lazily when actually needed. The common increment pattern x = x + 1 is even believed to be outright impossible. This paper discusses a multi-year project examining how high school students think of assignments and variables. In particular, where does the misconception of storing entire calculations come from? Can we explain the students' thinking and help them develop correct models of how programming works? It is particularly striking that a model of the computer as a machine with algebraic capabilities would indeed produce the observed misconceptions. The misconception might simply be attributed to the expectation that the computer performs computations the exact same way students are taught to in mathematics.
 
-### Kommentar om artikeln: 
+> Kommentar om artikeln: 
 
-Det här var en intressant artikeln, då den fördjupar sig i hur en elevs mattekunskaper kan skapa problem när de ska lära sig programmera. Studien är gjord på gymnasieelever, men jag tänker att det ändå är applicerbart på våra studenter, då de oftast ändå kommer direkt från gymnasiet och oftast inte har programmerat tidigare. Artikeln fokuserar på variabler och hur variabler i programmering skiljer sig från variabler i python. Den fokuserar på tre olika delar i variabler (kopierat direkt från artikeln):
+> Det här var en intressant artikeln, då den fördjupar sig i hur en elevs mattekunskaper kan skapa problem när de ska lära sig programmera. Studien är gjord på gymnasieelever, men jag tänker att det ändå är applicerbart på våra studenter, då de oftast ändå kommer direkt från gymnasiet och oftast inte har programmerat tidigare. Artikeln fokuserar på variabler och hur variabler i programmering skiljer sig från variabler i python. Den fokuserar på tre olika delar i variabler (kopierat direkt från artikeln):
 
-_**Syntax.** Some students believe that assignments are symmetric, i. e. x = 2 and 2 = x are both valid. Others believe that a variable’s name determines its contents, e. g., that a variable called “max” will automatically hold the maximum value of a list._
+> _**Syntax.** Some students believe that assignments are symmetric, i. e. x = 2 and 2 = x are both valid. Others believe that a variable’s name determines its contents, e. g., that a variable called “max” will automatically hold the maximum value of a list._
 
-_**The Nature of Variables.** Variables are sometimes seen as boxes that can hold more than one value or have a memory. Some students also think that after a variable has been accessed, it is “empty” afterwards. An interesting misconception is that variables hold unevaluated expressions such as 2 + 3 or x The actual value would then be computed when the variable’s value is accessed. This notion is discussed in detail in this paper._
+> _**The Nature of Variables.** Variables are sometimes seen as boxes that can hold more than one value or have a memory. Some students also think that after a variable has been accessed, it is “empty” afterwards. An interesting misconception is that variables hold unevaluated expressions such as 2 + 3 or x The actual value would then be computed when the variable’s value is accessed. This notion is discussed in detail in this paper._
 
-_**Assignments.** Due to the syntactical similarity with equations, some students believe that assignments are actual equations to be solved by the computer. Others believe that an assignment such as x = y links the two variables together, so that x and y will always hold the same value. This last misconception of x = y linking x and y together becomes much more relevant when references are introduced. For instance, in Python x and y might indeed be linked together if y is a list. Interestingly, some students believe that the entire “equation” is stored. This misconception is very similar to the notion that a variable holds the entire unevaluated expression. The difference between this misconception and the idea that a variable holds an unevaluated expression might lie in that some students do not think in terms of variables at all but assume that the computer stores equations independently of variables._
+> _**Assignments.** Due to the syntactical similarity with equations, some students believe that assignments are actual equations to be solved by the computer. Others believe that an assignment such as x = y links the two variables together, so that x and y will always hold the same value. This last misconception of x = y linking x and y together becomes much more relevant when references are introduced. For instance, in Python x and y might indeed be linked together if y is a list. Interestingly, some students believe that the entire “equation” is stored. This misconception is very similar to the notion that a variable holds the entire unevaluated expression. The difference between this misconception and the idea that a variable holds an unevaluated expression might lie in that some students do not think in terms of variables at all but assume that the computer stores equations independently of variables._
 
-De här tre delarna tycker jag verkar viktiga även för våra kurser och kan vara bra delar att visualisera för studenterna redan från början av kursen (vet att jag själv sett dessa problem och att jag tagit upp delar av det som exempel för studenterna på övningar/labbtillfällen.
+> De här tre delarna tycker jag verkar viktiga även för våra kurser och kan vara bra delar att visualisera för studenterna redan från början av kursen (vet att jag själv sett dessa problem och att jag tagit upp delar av det som exempel för studenterna på övningar/labbtillfällen.
 
-Ett annat intressant stycke från artikeln som jag tycker är värt att nämna är: _"Of particular importance are the answers to problem [P4]. They show that, indeed, some students’ mental models of the evaluation and assignment of variables are wrong. Roughly a third of the students seems to have assumed that an assignment is evaluated lazily at the time when the variable’s value is actually used."_
+> Ett annat intressant stycke från artikeln som jag tycker är värt att nämna är: _"Of particular importance are the answers to problem [P4]. They show that, indeed, some students’ mental models of the evaluation and assignment of variables are wrong. Roughly a third of the students seems to have assumed that an assignment is evaluated lazily at the time when the variable’s value is actually used."_
 
-Det här är resultatdiskussion utifrån elevernas svar på denna uppgift:
+> Det här är resultatdiskussion utifrån elevernas svar på denna uppgift:
 
-x = 5
+> x = 5
 
-def f(x):
+> def f(x):
 
-  return x∗x
+>   return x∗x
 
-g = x∗x
+> g = x∗x
 
-x = 8
+> x = 8
 
-print f(2)
+> print f(2)
 
-print f(x)
+> print f(x)
 
-print g
+> print g
 
-Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge för resultat.
+> Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge för resultat.
 
 ## Teaching Python programming to novices: Addressing misconceptions and creating a development environment
 
