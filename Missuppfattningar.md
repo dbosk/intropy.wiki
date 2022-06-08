@@ -2,6 +2,8 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 # Sammanfattning av det jag hittat (inför mötet 10/6)
 
+> Skriv några rader angående vad du hittat för olika missförstånd, hur många ggr de dykt upp, hur många artiklar du hittat, vad som vore intressant att söka vidare efter och vilka stigar du skulle vilja följa (typ det om matte och environment)
+
 # Nyckelord för sökningar
 
 - [Google Scholar: "common misconceptions in intro to programming"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+in+intro+to+programming&btnG=)
