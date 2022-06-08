@@ -15,9 +15,11 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 > Nu i början har jag valt att fokusera på det som är gjort på denna sida av 2000-talet. Tänker att de som lär sig programmera idag har en annan initial förståelse för datorer, än de som lärde sig programmera på 80-talet. 
 
+> Har avslutat en sökning när det gått 10 artiklar som säger samma sak, eller 10 artiklar som inte handlar om det jag söker efter
+
 > Vissa artiklar har jag valt bort pga att de fokuserar på varför man ska/inte ska använda ett visst språk inom cs1. Kan vara intressant att läsa artiklarna om python senare, men upplever de för subjektiva för skedet vi är i nu.
 
-> Har avslutat en sökning när det gått 10 artiklar som säger samma sak, eller 10 artiklar som inte handlar om det jag söker efter
+> Vissa artiklar har jag valt bort då dem kretsar kring ett visst verktyg som ska mäta studenternas kunskap m.m, upplever inte att vi tänkt börja använda något sånt och känns som ett helt egen del av det ghär projektet att sätta sig in i alla olika typer av simulationer som finns därute. 
 
 > Vissa artiklar som verkar intressanta har jag inte åtkomst till. Lagt länkar till dessa, tillsammans med abstrakt, längst ner. FYI.
 # Celinas kladdpapper
