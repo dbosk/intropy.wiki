@@ -204,7 +204,16 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > Previous investigations of student errors have typically focused on samples of hundreds of students at individual institutions. This work uses a year's worth of compilation events from over 250,000 students all over the world, taken from the large Blackbox data set. We analyze the frequency, time-to-fix, and spread of errors among users, showing how these factors inter-relate, in addition to their development over the course of the year. These results can inform the design of courses, textbooks and also tools to target the most frequent (or hardest to fix) errors.
 
-> Kommentar om artikeln: 
+> Kommentar om artikeln: Tycker om det här! De har väldigt mycket data och man kan tydligt se vilka fel som görs ofta. De har inte dragit några kopplingar till missförstånden och avsaknaden av en djupare förståelse, men det är ju sånt man kan sitta och filosofera över! Det jag tycker är mest intressant med denna artikel är att det dyker upp såna misstag/missförstånd som inte nämnts i tidigare artiklar (t.ex. 1.). De tre vanligaste felen (gjordes fler än 1000 ggr) är dessa tre:
+
+> 1. Use of == instead of .equals to compare strings.
+For example: if (a == "start") ...
+
+> 2. A method that has a non-void return type is called and its return value ignored/discarded.
+For example: myObject.toString();
+
+> 3. Confusing “short-circuit” evaluators (&& and ||) with conventional logical operators (& and |).
+For example: if ((a == 0) & (b == 0)) ...
 
 ## Programming Misconceptions in an Introductory Level Programming Course Exam
 
