@@ -1,5 +1,7 @@
 Vanliga missuppfattningar inom olika områden för programmering.
 
+# Sammanfattning av det jag hittat (inför mötet 10/6)
+
 # Nyckelord för sökningar
 
 - [Google Scholar: "common misconceptions in intro to programming"](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=common+misconceptions+in+intro+to+programming&btnG=)
@@ -178,7 +180,23 @@ Där eleverna hade svårt att svara på vad print f(x) och print g skulle ge fö
 
 > Novice programmers' understanding of conditional and loop constructs are often incomplete. They seem to understand a single conditional or single loop, but fail to understand the combination of them. We propose a method for finding misconceptions underlying this failure. We first developed a tracing quiz set to locate the exact points at which students will fail. Second, we identified some misconceptions from experiments on five courses. Third, to use and validate these misconceptions, we developed an interactive test system which showed the correct answers to the students and requested them to describe their explanations. The experiments showed that some misconceptions affected the overall performance of the students.
 
-> Kommentar om artikeln: 
+> Kommentar om artikeln: Okej, den här studien är gjord på studenter som lär sig programmera mha ruby, så nog bra om man hittar en till studie som hittat samma svårigheter på ämnet loopar och if-satser. Men det här är de sju svårigheter de hitta hos studenterna, där NFL är den som var vanligast:
+
+> **CVIC Change Variable In Condition** - Interpret variables in the conditional part of conditionals as control variables.
+
+> **CVIC2 Change Variable In Condition 2** - Interpret variables in the conditional part of conditionals as the end value of the enclosing loop.
+
+> **CVIL: Change Variable In Loop** -  Interpret variables in conditionals as control variables. 
+
+> **CVIL2 Change Variable In Loop 2** - Interpret variables in conditionals as the end value of the enclosing loop.
+
+> **CVISL Change Variable In Simple Loop** - Interpret variables in the body of conditionals as control variables.
+
+> **NFL Neglect(ignore) For Loop**- Ignore loop when the body has no control variables. 
+
+> **RAA Regard As Array** - Interpret substitution to keep the previous values. 
+
+> Utöver detta så går den mest in på tracing quizzet de skapat, vilket inte är applicerbart för oss (förutom inspo om vi vill göra ett test).
 
 ## 37 Million Compilations: Investigating Novice Programming Mistakes in Large-Scale Student Data
 
