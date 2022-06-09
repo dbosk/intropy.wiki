@@ -234,7 +234,7 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > Learning to program is known to be a difficult task, as the students typically lack the intrinsic motivation and find the new skills required difficult to master. It is hence typical for the educators to try to constantly improve their teaching methods to enhance the quality and outcome of the courses. We have developed an educational tool called ViLLE, which allows us to create interactive and automatically assessed programming exercises easily. In these exercises, the students have a near-to-authentic programming environment with compiler output and error messages provided. The same tool was used in our university's introductory programming course's final exam. In this paper, we analyze students' answers to three different coding exercises in this final exam. Since ViLLE automatically stores the program code when compiled, we have an access to previously unseen amounts of iterations of the exercise instead of just the final submission. The data is analyzed to identify typical misconceptions in programming exercises, and to show how the students gradually improve their answers based on the results and error messages. Finally, we discuss how the results of the analysis can be utilized to tackle these misconceptions during the course.
 
-> Kommentar om artikeln:
+> Kommentar om artikeln: Inget nytt här. Studien gjordes på 9 (??) studenter i java och missförstånden som hittades var detsamma som andra studier hittat. Inga nya reflektioner värda att nämnas.
 
 ## Identifying student misconceptions of programming
 
@@ -242,7 +242,7 @@ Hur en ska planera, skriva och felsöka i ett program är något som är svårt 
 
 > Computing educators are often baffled by the misconceptions that their CS1 students hold. We need to understand these misconceptions more clearly in order to help students form correct conceptions. This paper describes one stage in the development of a concept inventory for Computing Fundamentals: investigation of student misconceptions in a series of core CS1 topics previously identified as both important and difficult. Formal interviews with students revealed four distinct themes, each containing many interesting misconceptions. Three of those misconceptions are detailed in this paper: two misconceptions about memory models, and data assignment when primitives are declared. Individual misconceptions are related, but vary widely, thus providing excellent material to use in the development of the CI. In addition, CS1 instructors are provided immediate usable material for helping their students understand some difficult introductory concepts.
 
-> Kommentar om artikeln: 
+> Kommentar om artikeln: Tar inte upp några nya grejer. Fokuserar mycket på minne, vilket inte är något vi fokuserar på under kursen. Studien är fokuserad på java.
 
 ## Thinking out of the box: comparing metaphors for variables in programming education
 
