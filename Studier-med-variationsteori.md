@@ -1,9 +1,9 @@
 Dokumentation av studier som använder variationsteori.
 
-# Rubrik 1
+# Nyckelord för sökningar
 
 Text text
 
-# Rubrik 2
+# Studier
 
 Text text
