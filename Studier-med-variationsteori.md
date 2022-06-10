@@ -6,4 +6,5 @@ Text text
 
 # Studier
 
-Text text
+## Variation theory applied to students’ conceptions of computer programming
+https://ieeexplore.ieee.org/abstract/document/6821840
