@@ -7,6 +7,7 @@ Vanliga missuppfattningar inom olika områden för programmering.
 * Variabelmissförstånd. Hur, var och när variabeluttryck utförs av programmet. g = x*x utförs på en gång och sparas som en konstant, det är inte uttrycket som sparas ner i g. 
 * Skillnaden mellan while och for. De ska användas vid olika tillfällen, men studenter hittar oftast en favorit.
 * Objekt/klasser. Hur klasser fungerar enligt studenter påverkas kraftigt av de första klasserna de ser. 
+* Skillnaden mellan matte-syntax och programmeringssyntax.
 
 # Nyckelord för sökningar
 
