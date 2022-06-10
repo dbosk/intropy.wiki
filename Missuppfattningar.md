@@ -2,7 +2,11 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 # Sammanfattning av det jag hittat (inför mötet 10/6)
 
-> Skriv några rader angående vad du hittat för olika missförstånd, hur många ggr de dykt upp, hur många artiklar du hittat, vad som vore intressant att söka vidare efter och vilka stigar du skulle vilja följa (typ det om matte och environment)
+> Jag har gjort tre olika sökningar, där jag hittat 14 intressanta artiklar. Det finns fler artiklar som säger samma sak, men valt de som säger mest och som har intressanta/nya vinklar. De vanligaste missförstånden jag hittat är:
+* Syntaktiska missförstånd, t.ex skillnaden mellan a=b och a==b. Även 2 = a och a = 2.
+* Variabelmissförstånd. Hur, var och när variabeluttryck utförs av programmet. g = x*x utförs på en gång och sparas som en konstant, det är inte uttrycket som sparas ner i g. 
+* Skillnaden mellan while och for. De ska användas vid olika tillfällen, men studenter hittar oftast en favorit.
+* Objekt/klasser. Hur klasser fungerar enligt studenter påverkas kraftigt av de första klasserna de ser. 
 
 # Nyckelord för sökningar
 
