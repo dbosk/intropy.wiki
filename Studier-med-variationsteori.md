@@ -1,0 +1,1 @@
+Dokumentation av studier som använder variationsteori.
