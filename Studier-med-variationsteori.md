@@ -98,9 +98,112 @@ those definitions and the variations of examples and
 questions that will help create an enacted object of
 learning that makes those critical aspects visible. "
 
-## [Holistic approach to learning and teaching introductory object-oriented programming](https://www.tandfonline.com/doi/full/10.1080/08993408.2010.486260?scroll=top&needAccess=true)
+## [Holistic approach to learning and teaching introductory object-oriented programming]( https://doi.org/10.1080/08993408.2010.486260)
 Skriven av: Neena Thota & Richard Whitfield
 
 Abstract: _This article describes a holistic approach to designing an introductory, object-oriented programming course. The design is grounded in constructivism and pedagogy of phenomenography. We use constructive alignment as the framework to align assessments, learning, and teaching with planned learning outcomes. We plan learning and teaching activities, and media with an understanding of variation theory and the ways in which students learn to program. We outline the implementation of the course, and discuss the findings from the first cycle of an action research study with a small sample of undergraduate students. An investigation of the preferred (deep/surface) learning approaches of the students led us to believe that these approaches can be influenced through course design. Personal constructs of the students, elicited through the repertory grid technique, revealed that rich inventories of learning resources are highly valued. We comment on the transformational processes of the experience of the participants, and identify areas for further refinement and investigation in the next action research cycle._
 
+Kommentar: Denna artikel har samma syfte som oss. "This article traces the attempt to understand and
+adopt learning and teaching theories to design an introductory OOP
+course.". Det dom kommer fram till är att efter denna studie så förstår dom studenternas perspektiv bättre. Alltså inga "woow" resultat som vi kan använda oss av. Dock tar dom upp vissa saker som är intressanta även för oss.
+
+### Andra studier som bygger upp författarens kurs:
+1) In terms of implementing variation theory, Marton and Trigwell
+(2000) mention the possibility of opening up new patterns of variation
+with the use of information technology. Computer science education, by
+necessity, is dependent on software for teaching and learning. **A range of
+educational media such as learning objects, visualization, development,
+and animation tools are available for OOP. The incorporation of some of
+these tools with a learning management system is reported by Ro¨ßling
+and Kothe (2009).**
+
+2) A principled approach for generating a teaching
+strategy with educational media can be found in the Conversational
+Framework developed by Laurillard (2002). This framework is based on
+phenomenographic research and combines discursive, adaptive, interactive, and reflective activities matched with educational media.
+Laurillard prescribed a sequence of iterations of dialogue, actionfeedback, adaptation, and reflection to expose students to new ideas, to
+improve their practice, and link this improved practice to further
+developed understanding. The framework seemed a purposeful way to
+integrate learning opportunities, assessment and feedback mechanisms,
+and management of student progression with OOP-related tools and the
+university’s learning management system.
+
+### Metoder författaren lärde sig under studiens gång som hon kommer att använda sig av/redan implementerat:
+![image](https://user-images.githubusercontent.com/77624715/173537602-cd053cb8-2cf7-41a8-8e70-e7b56d2a9e9c.png)
+
+a) "Students were expected to use the full range of assessment and other
+teaching and learning activities to achieve the desired programming
+outcomes and affective values. The curriculum was tailored to emphasize
+particular ways or even the full range of possible ways of going about
+learning to program (Bruce et al., 2004). Students modeled real world
+problems and followed the entire process from analysis to implementation
+of code (Eckerdal & Thune´, 2005). Several opportunities were given to
+students to contrast, generalize, and separate aspects of approaches
+(Marton et al., 2004) in preparing the assignments given to achieve ILO2.
+Then, the students fused all of these aspects, to complete the end-of-term
+project to achieve ILO3."
+
+b) "Collaborative work using pair and team programming projects, and
+guided practice activities were incorporated (Van Gorp & Grissom, 2001;
+Wulf, 2005). A broad range of learning contexts – peer assessment, oral
+presentations, interactive lectures/labs, and role plays – were employed to
+deepen understanding and to keep students engaged and motivated (Biggs
+& Tang, 2007). Constructivist recommendations for effective learning in
+programming were followed: The identification of students’ preconceptions, and the provision of adequate and appropriate tools (Hadjerrouit,
+1999). Helpful resources for the novice programmers were available in the
+form of adaptive quizzes, and lecturer and peer feedback. Course content,
+code samples, and tutorial exercises were provided online through the
+university’s learning management system. Prior knowledge and possible
+range of learning styles (Felder & Silverman, 1988) were acknowledged by
+presenting a variety of material that was suitable for novices and for
+challenging more experienced students."
+
+c) "Specific attention was paid to increasing the relevance of the course and
+student motivation for learning (Booth, 1997). Writing about their
+personal goals and learning plans enabled students to define their aims
+and to reflect on their level of motivation. Journal entries, on topics such as
+pair programming, team work, and testing, focused the attention of the
+students on the relevance of these for programming. Best practices in OOP
+included interpreting code before producing code at the method, class and
+class model levels (Caspersen & Bennedsen, 2007). Practice exercises at
+different levels of proficiency were matched with the intended learning
+outcomes to encourage qualitatively different conceptual understandings.
+These activities explicitly addressed student misconceptions of objects and
+classes (Ragonis & Ben-Ari, 2005; Robins et al., 2003). Examples that were
+relevant and familiar to multi-cultural groups (Suhonen, Thompson,
+Davies, & Kinshuk, 2007) were cited in class to create dimensions of
+variation. Use of unified modeling language (UML) diagrams, and
+debugger was added so that student could comprehend the critical aspects
+of understanding objects and classes (Eckerdal & Thune´, 2005)."
+
+
+### Studien kom fram till att (tog ut delar som kan vara intressant för oss):
+1) "We have learnt that students consider a choice of
+resources, assignments, and activities as helpful for programming. Our
+students prefer a variety of informational sources created specifically for
+them rather than links to web resources available online. Preparing and
+collecting the material required extra preparation, but our use of
+narrative media for varied content seems to have yielded significant
+benefits to the students."
+
+2) "Understanding and knowledge of programming was perceived to
+develop through skills based activities and brainstorming together for
+ideas. The written exam and practice quizzes were not very popular as our
+students preferred to design and create programs, rather than answer
+questions about vocabulary or trace code. Detailed feedback was deemed
+effective for learning. We admit that it entails a lot of work to use grade
+descriptors and to return exhaustive comments on assignments and
+projects. Pair programming was preferred over programming by oneself.
+Peer help and the team project were ranked as being only moderately
+useful for effective learning."
+
+3) We intend to design materials in-house to bring out critical aspects to
+tackle the persistent OOP-related errors and misconceptions that we have
+noticed. 
+
+4) "We have also been alerted to the need for formal instruction for
+students to develop essential team skills." 
+
+5) "Jacobs (2000) suggests that evaluators of educational innovations
+should combine formative, summative, and illuminative measures."
 
