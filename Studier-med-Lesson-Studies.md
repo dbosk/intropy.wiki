@@ -1,6 +1,10 @@
 ## Nyckelord för sökningar
 [Google Scholar | lesson study Python](https://www.semanticscholar.org/search?q=Lesson%20study%20python&sort=relevance&page=4)
 
+## Kriterier
+
+Sökningen kommer i första hand att rikta sig på python. I andra hand kommer även sökning att rikta sig på andra programmeringsspråk exempelvis java, dock kommer fokus att vara endast på de delar som är gemensamma mellan programmeringsspråket och python exempelvis hur en while-loop fungerar.
+
 ##  Studier
 
 [Integrating programming in Swedish school mathematics: description of a research project](https://www.diva-portal.org/smash/get/diva2:1432043/FULLTEXT02.pdf)
