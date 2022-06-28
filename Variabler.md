@@ -1,5 +1,0 @@
-# Variabler
-
-## Sammanfattning
-
-## Studier
