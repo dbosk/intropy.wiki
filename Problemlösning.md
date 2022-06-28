@@ -1,5 +1,0 @@
-# Problemlösning
-
-## Sammanfattning
-
-## Studier
