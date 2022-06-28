@@ -35,11 +35,9 @@ Vanliga missuppfattningar inom olika områden för programmering.
 
 ## Delar jag vill gå in djupare på
 * Hur olika textredigerare påverkar studenternas lärande (och minskar missförstånden)
-* Conceptual Change theories (nämndes i en artikel)
 * Hur man ska göra labbar som gör ett studenterna får ut så mycket som möjligt från dem (alltså hur ska instruktionerna se ut för att undvika att studenternas kognitiva hjärna inte blir overflowed)
 * Hur bra exempel ser ut för att täcka för hål och minska missförstånden (exempel för föreläsningar och övningar)
 * Vad som är bra programmeringsstrategier på en nybörjarnivå (hur man ska lägga upp sin programmering när man ska lösa ett större prolem)
-* Bruce’s list of Python programming misconceptions (Bruce, 2015) (användes i en av artiklarna)
 * Kan elevernas prestation påverkas om en labb kretsar kring matte? Och hur ska man hjälpa eleverna att skilja på matte och programmering?
 
 
