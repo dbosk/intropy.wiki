@@ -1,5 +1,0 @@
-# Funktioner
-
-## Sammanfattning
-
-## Studier
