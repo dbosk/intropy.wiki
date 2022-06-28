@@ -1,5 +1,0 @@
-# Upprepningar
-
-## Sammanfattning
-
-## Studier
