@@ -12,7 +12,7 @@
 Step-by-step patterns in variation theory (with the example of learning what the color green is):
 
 1. Contrast (vary the critical concept) - showing a picture of a circle that is green, and a circle that is the color blue. 
-2. Generalisation (vary the non-critical aspect) - showing several figures that are green, but has different shapes. Here the green color is the variant, and we have variation on the shape of the figures. 
+2. Generalisation (vary the non-critical aspect) - showing several figures that are green, but has different shapes. Here the green color is the variant, and we have variation on the shape of the figures. Called induction if it comes before the pattern contrast.
 3. Fusion (vary both critical and non-critical aspect) - show different figures that vary in color and in shape, to fuse the two earlier steps.
 
 One can vary the order of these steps, but it has been found to be more efficient to start with the contrast. 
